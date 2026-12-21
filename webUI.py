@@ -6,10 +6,19 @@ window = tkinter.Tk()
 window.title("Video Checker")
 window.geometry("600x500")
 
-input = tkinter.Entry(window, width=50)
-input.grid(row=0, column=1, padx=60, pady=150)
+frame = tkinter.Frame(window)
+frame.pack(pady=127)
 
-button = tkinter.Button(window, text="Check Video")
-button.grid(row=0, column=2, padx=0.5, pady=140)
+input = tkinter.Entry(frame, width=50)
+input.pack(padx=137, pady=10)
+
+input2 = tkinter.Entry(frame, width=50)
+input2.pack(padx=137, pady=10)
+
+button = tkinter.Button(frame, text="Check Video")
+button.pack(padx=137, pady=10)
+
+label = tkinter.Label(frame, text="Larynde[PH]")
+label.pack(padx=137, pady=10)
 
 window.mainloop()
