@@ -7,18 +7,27 @@ window.title("Video Checker")
 window.geometry("600x500")
 
 frame = tkinter.Frame(window)
-frame.pack(pady=127)
+frame.place(relx=0.28)
+frame.pack(pady=150)
 
 input = tkinter.Entry(frame, width=50)
-input.pack(padx=137, pady=10)
+input.place(relx=0.18)
+input.pack(padx=190, pady=10)
 
 input2 = tkinter.Entry(frame, width=50)
-input2.pack(padx=137, pady=10)
+input2.place(relx=0.18)
+input2.pack(padx=190, pady=10)
 
 button = tkinter.Button(frame, text="Check Video")
 button.pack(padx=137, pady=10)
 
-label = tkinter.Label(frame, text="Larynde[PH]")
+label = tkinter.Label(frame)
 label.pack(padx=137, pady=10)
+
+label2 = tkinter.Label(frame, text="Enter Old Video Link: ")
+label2.place(relx=0.10, rely=0.04)
+
+label3 = tkinter.Label(frame, text="Enter New Video Link: ")
+label3.place(relx=0.10, rely=0.28)
 
 window.mainloop()
