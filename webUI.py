@@ -1,5 +1,5 @@
 import tkinter
-
+import web
 
 window = tkinter.Tk()
 
@@ -18,7 +18,7 @@ input2 = tkinter.Entry(frame, width=50)
 input2.place(relx=0.18)
 input2.pack(padx=190, pady=10)
 
-button = tkinter.Button(frame, text="Check Video")
+button = tkinter.Button(frame, text="Check Video", command=web.getVideo)
 button.pack(padx=137, pady=10)
 
 label = tkinter.Label(frame)
