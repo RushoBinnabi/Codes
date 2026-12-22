@@ -21,5 +21,5 @@ def getVideo():
     time.sleep(30)
     newVideoLinkElement = driver.find_element(By.CLASS_NAME, "style-scope ytd-player").get_attribute("href")
     print()
-    print("Is the new video on the site? => " + str(videoLinkElement == newVideoLinkElement))
+    webUI.label.config(text=f"Is the new video on the site? =>  + {(videoLinkElement == newVideoLinkElement)}")
     driver.quit()
