@@ -1,5 +1,12 @@
+# Name: Rusho Binnabi
+# Date: 12/23/2026
+# Project: Web Video Checker
+# Contact Information: RushoBinnabi123@yahoo.com
+
 import tkinter
 import web
+
+# this webUI.py file displays the UI designed for the web.py file.
 
 window = tkinter.Tk()
 

@@ -1,11 +1,20 @@
+# Name: Rusho Binnabi
+# Date: 12/23/2026
+# Project: Web Video Checker
+# Contact Information: RushoBinnabi123@yahoo.com
+
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 import time
 import webUI
 
+# this web.py file uses the webUI.py file to check links from the embedded videos and checks to see if they are the same.
+
 driver = ""
 videoLinkElement = ""
 newVideoLinkElement = ""
+
+# this getVideo() function gets the links from the embedded videos and checks to see if they are the same.
 
 def getVideo():
     global driver
