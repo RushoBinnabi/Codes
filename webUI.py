@@ -13,6 +13,18 @@ window = tkinter.Tk()
 window.title("Video Checker")
 window.geometry("600x500")
 
+frame2 = tkinter.Frame(window)
+frame2.place(relx=0.04)
+
+radioButton1 = tkinter.Radiobutton(frame2, text="Chrome")
+radioButton1.place(relx=0.18)
+radioButton1.pack(padx=190, pady=50)
+
+radioButton2 = tkinter.Radiobutton(frame2, text="Firefox")
+radioButton2.place(relx=0.18)
+radioButton2.pack(padx=190)
+
+
 frame = tkinter.Frame(window)
 frame.place(relx=0.28)
 frame.pack(pady=150)
