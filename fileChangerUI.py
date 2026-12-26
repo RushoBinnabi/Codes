@@ -1,4 +1,14 @@
+# Name: Rusho Binnabi
+# Date: 12/26/2026
+# Project: fileExtensionChangerUI
+# Contact Information: RushoBinnabi123@yahoo.com
+
+# this script manages the UI for the fileChanger.py file.
+
+# run this script from the folder containing the files with the extensions you want to change.
+
 import tkinter
+import fileChanger
 
 window = tkinter.Tk()
 
@@ -21,7 +31,7 @@ input2 = tkinter.Entry(frame, width=50)
 input2.place(relx=0.18)
 input2.pack(padx=190, pady=10)
 
-button = tkinter.Button(frame, text="Convert File Type")
+button = tkinter.Button(frame, text="Convert File Type", command=fileChanger.changeFileExtension)
 button.pack(padx=137, pady=10)
 
 label = tkinter.Label(frame)

@@ -8,27 +8,13 @@
 # run this script from the folder containing the files with the extensions you want to change.
 
 import os
+import fileChangerUI
 
-def changeFileExtension(directory, oldExtension, newExtension):
-    for file in os.listdir(directory):
-        if file.endswith(oldExtension):
+def changeFileExtension():
+    oldFileExtension = fileChangerUI.input.get()
+    newFileExtension = fileChangerUI.input2.get()
+    for file in os.listdir(os.getcwd()):
+        if file.endswith(oldFileExtension):
             obj = os.path.splitext(file)[0]
             ext = os.path.splitext(file)[1]
-            os.rename(obj + ext, obj + newExtension)
-
-folder = input("Enter Directory: ")
-oldFileExtension = input("Enter Old File Extension: ")
-newFileExtension = input("Enter New File Extension: ")
-
-changeFileExtension(folder, oldFileExtension, newFileExtension)
-
-condition = input("\nDo you want to use the program again? (y/n) ")
-
-while condition == "y":
-    folder = input("Enter Directory: ")
-    oldFileExtension = input("Enter Old File Extension: ")
-    newFileExtension = input("Enter New File Extension: ")
-    changeFileExtension(folder, oldFileExtension, newFileExtension)
-    condition = input("\nDo you want to use the program again? (y/n) ")
-    if condition == "n":
-        exit
+            os.rename(obj + ext, obj + newFileExtension)
