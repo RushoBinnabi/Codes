@@ -10,3 +10,4 @@ textLinkFile = input(str("Please enter the filename: "))
 
 readLinksFromFile(textLinkFile)
 print("Finished!")
+input("")
