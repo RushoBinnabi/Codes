@@ -16,14 +16,16 @@ def readLinksFromFile(file): # takes a text file as the parameter.
     if options == "mp4":
         for i in lines:
             results = subprocess.run(f"yt-dlp -t mp4 {i}", shell=True, capture_output=True, text=True) # stores the output in the results variable to be used later.
-            if "WARNING: " or "ERROR: " in results.stderr.splitlines():
+            if "ERROR: " in results.stderr.splitlines():
                 print(f"{lines.index(i) + 1}: {i.strip("\n")} could not be parsed.") # filters and only shows the links that had warning or errors and couldn't be parsed and downloaded.
+            else:    
                 continue
     elif options == "mp3":
         for i in lines:
             results = subprocess.run(f"yt-dlp -t mp3 {i}", shell=True, capture_output=True, text=True)
-            if "WARNING: " or "ERROR: " in results.stderr.splitlines():
+            if "ERROR: " in results.stderr.splitlines():
                 print(f"{lines.index(i) + 1}: {i.strip("\n")} could not be parsed.")
+            else:
                 continue
 
 
@@ -35,7 +37,6 @@ if textLinkFile == "":
 options = input(str("Do you want to download the files as .mp3 or .mp4 (mp3/mp4)? "))
 print("-------------------------------------------")
 readLinksFromFile(textLinkFile)
-
 print("-------------------------------------------")
 print("Finished!")
 input("")
